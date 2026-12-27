@@ -46,9 +46,6 @@ The primary objective of this repository is to strengthen problem-solving abilit
 - Arrays
 - Strings
 - Linked Lists
-  - Singly Linked List
-  - Doubly Linked List
-  - Circular Linked List
 - Stack
 - Queue
 - Circular Queue
