@@ -37,7 +37,7 @@ Each element can be accessed using its index, starting from `0`.
 - Array Rotation
 - Frequency Counting
 - Advanced Array Problems
-
+ 
 ## 💻 Technologies Used
 
 - **Language:** Java
