@@ -28,7 +28,7 @@ This folder contains Java programs related to Binary Trees. It covers fundamenta
 - Search an Element
 - Diameter of a Binary Tree
 - Check if Two Trees are Identical
-- Check if a Binary Tree is Symmetric
+- Check if a Binary Tree is Symmetric. 
 - Lowest Common Ancestor (LCA)
 - Subtree of Another Tree
 - Top View and Bottom View
