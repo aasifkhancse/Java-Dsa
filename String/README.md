@@ -49,7 +49,7 @@ String/
 
 - Java
 
-🚀 How to Run
+🚀 How to Run. 
 
 1. Install JDK on your system.
 2. Open the terminal in the String folder.
